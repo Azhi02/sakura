@@ -1,11 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <title>樱花</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #ffd6e0, #e8f4ff);
+            font-family: "Microsoft Yahei", sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffffdd;
+            backdrop-filter: blur(10px);
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(255, 150, 180, 0.25);
+            text-align: center;
+            max-width: 520px;
+        }
+        h1 {
+            color: #c84f7c;
+            margin-bottom: 24px;
+            font-size: 28px;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        a {
+            display: inline-block;
+            color: #2468b3;
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+        a:hover {
+            color: #c84f7c;
+            text-decoration: underline;
+        }
+        h2 {
+            font-size: 14px;
+            color: #666;
+            font-weight: normal;
+        }
+    </style>
 </head>
 <body>
-    <h1>sakura 个人主页</h1>
-    <img src="78b950801111314f70c8187c6ca02657.jpg" alt="图片">
+    <div class="card">
+        <h1>sakura 个人主页</h1>
+        <img src="78b950801111314f70c8187c6ca02657.jpg" alt="图片">
+        <a href="https://github.com/ffffffff0x/1earn/tree/master/1earn">https://github.com/ffffffff0x/1earn/tree/master/1earn</a>
+        <h2>图片来源网上，如有侵权，立即删除</h2>
+    </div>
 </body>
 </html>
